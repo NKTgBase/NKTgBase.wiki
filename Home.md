@@ -1,31 +1,22 @@
-Welcome to the NKTgUniversa API  Wiki, NKTgUniversa API  API is formally established as a Universal Dynamics Ecosystem — a cross-disciplinary platform for modeling variable inertia, dynamic mass interactions, and systemic motion across physical, scientific, computational, engineering, economic, and social domains.
+Bienvenue sur le Wiki de l’API NKTgUniversa. L’API NKTgUniversa est officiellement établie comme un Écosystème de Dynamique Universelle — une plateforme interdisciplinaire pour modéliser l’inertie variable, les interactions de masses dynamiques et le mouvement systémique dans les domaines physique, scientifique, informatique, ingénierie, économique et social.
 
-**📚 Main Sections**
+📚 Sections principales
 
+🔌 Guide de l’API
+Documentation orientée développeur — syntaxe, méthodes, exemples d’intégration et modèles d’utilisation.
 
+📐 Structure de la bibliothèque NKTgLaw
+La structure de la bibliothèque NKTgLaw définit clairement ses composants — un cœur pour la logique computationnelle, api/server pour les interfaces, clients/sdk pour les liaisons linguistiques, ainsi que tests, benchmarks, documentation et fondations pour le support théorique.
 
-🔌 **API Guide**
+🌌 API NKTgUniversa
+Spécification centrale et objectif de l’API unifiée NKTgUniversa.
 
-Developer-oriented documentation — syntax, methods, integration examples, and usage patterns.
+📐 Théorie
+Fondements théoriques de la NKTg Law — dérivations, invariants et interprétation physique.
 
-📐 **NKTgLaw Library Structure**
+🌍 À propos du projet
+NKTgLaw est conçu pour servir de NKTgUniversa API — Cette présence distribuée établit NKTgUniversa API comme un écosystème de dynamique universelle indépendant, vérifiable et accessible à la communauté, en accord avec les principes de la science ouverte, de la collaboration interdisciplinaire et de la reproductibilité globale.
 
-The NKTgLaw Library Structure clearly defines its components — a core for computational logic, api/server for interfaces, clients/sdk for language bindings, along with tests, benchmarks, docs, and foundations for theoretical suppor
+Ce wiki fournit un aperçu théorique et des conseils pratiques pour implémenter l’API dans la recherche, l’ingénierie et les systèmes logiciels.
 
-🌌 **NKTgUniversa API**
-
-Core specification and purpose of the unified NKTgUniversa  API.
-
-
-📐 **Theory**
-
-Theoretical foundations of the NKTg Law — derivations, invariants, and physical interpretation.
-
-
-🌍**About the Project**
-
-NKTgLaw is designed to serve as a NKTgUniversa  API — This distributed presence establishes NKTgUniversa  API as an independent, verifiable, and community-accessible Universal Dynamics Ecosystem, aligned with the principles of open science, cross-domain collaboration, and global reproducibility
-
-This wiki provides theoretical insight and practical guidance for implementing the API in research, engineering, and software systems.
-
-**📦 Repository:** NKTg Law on Varying Inertia
+📦 Dépôt : NKTg Law sur l’inertie variable
