@@ -1,7 +1,9 @@
 <html>
 <body>
-<!--StartFragment--><p data-start="42" data-end="87">🗂 <strong data-start="45" data-end="85">Structure de la bibliothèque NKTgLaw</strong></p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+<!--StartFragment--><html><head></head><body><p>Voici la traduction en français :</p>
+<hr>
+<p>🗂 <strong>Structure de la bibliothèque NKTgLaw</strong></p>
+
 Dossier / Fichier | Description
 -- | --
 .github/workflows/ | Pipelines CI/CD pour les builds automatisés et les tests multi-langages (ex. qsharp-test.yml)
@@ -28,7 +30,7 @@ LICENSE-commercial.txt | Conditions de licence commerciale
 README.md | Aperçu du projet et instructions
 SECURITY.md | Politique de sécurité et signalement des vulnérabilités
 
-</div></div><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
 
