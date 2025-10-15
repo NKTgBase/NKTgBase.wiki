@@ -2,6 +2,8 @@ Welcome to the NKTgUniversa API  Wiki, NKTgUniversa API  API is formally establi
 
 **📚 Main Sections**
 
+
+
 🔌 **API Guide**
 
 Developer-oriented documentation — syntax, methods, integration examples, and usage patterns.
